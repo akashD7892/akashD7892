@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Akash Dubey</h1>
 <h3 align="center">A passionate frontend developer from India</h3>
 
-- 🔭 I’m currently working in **AbilitaEdge**
+- 🔭 I’m currently working in **TCS**
 
-- 🌱 I’m currently learning **MERN Stack**
+- 🌱 Worked in **MDM Platform - StiboStep and MERN Stack**
 
-- 💬 Ask me about **react, express, node, mongoDb**
+- 💬 Ask me about **Js,react, express, node, mongoDb and StiboStep**
 
 - 📫 How to reach me **akashdubey7892@gmail.com**
 
